@@ -22,4 +22,4 @@ This is an extension of the GPU support, which also brings in features like back
 
 After receiving a few remarks from our users about possible improvements in the PyDMD API, we aim at reworking our interface to provide the best possible experience.
 
-@nicola maybe you could tell something more here (if needed)
+@nicola @marco @sara maybe you could tell something more here (if needed)
