@@ -1,6 +1,6 @@
 # Roadmap
 
-In this page we provide an high level overview of future plans for PyDMD, namely the general direction for the project, next core features to be implemented and scheduled implementation of new PyDMD variants. Note that this does not take into account small features/bugfixes and spontaneous contributions from new developers. Please see our [issues](https://github.com/PyDMD/PyDMD/issues) page to have a deeper look on what we're working on.
+In this page we provide an high level overview of future plans for PyDMD, namely the general direction for the project, next core features to be implemented and scheduled implementation of new PyDMD variants. Note that this does not take into account small features/bugfixes and spontaneous contributions from new developers. Please consult our [issues](https://github.com/PyDMD/PyDMD/issues) page to have a deeper look on what we're working on at the moment.
 
 ## PyDMD variants
 
