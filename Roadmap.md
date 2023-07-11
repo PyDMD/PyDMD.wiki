@@ -14,7 +14,7 @@ All PyDMD variants involve many linear algebra operations, therefore the possibi
 
 This item is in now in the validation phase.
 
-## Support for NumPy-like matrix representation and linear algebra framework ([GLAPPO](https://github.com/PyDMD/glappo))
+## Support for NumPy-like linear algebra frameworks ([GLAPPO](https://github.com/PyDMD/glappo))
 
 This is an extension of the GPU support, which also brings in features like backpropagation (inheriting from PyTorch or JAX). Development in this direction is now focused on stabilisation of the results.
 
