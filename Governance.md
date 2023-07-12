@@ -1,17 +1,14 @@
+# PyDMD Governance
 This document contains the formal governance structure of the PyDMD project. Its aim is to clarify how decisions are made with respect to community interactions, including the relationship between open-source development and work that may be funded by for-profit and non-profit entities.
 
 ## Code of Conduct
 The PyDMD community strongly values inclusivity and diversity. We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation. Everyone in the community must adhere to the [Code of Conduct](https://github.com/PyDMD/PyDMD/blob/master/CODE_OF_CONDUCT.md) which reflects the values of our community. Violations of the code should be reported to members of the steering council, where the offenses will be handled on a case-by-case basis.
 
 ## Current Steering Council
-
-[Francesco Andreuzzi](https://github.com/fandreuz)
-
-[Nicola Demo](https://nicolademo.xyz/)
-
-[Sara Ichinaga](https://github.com/sichinaga)
-
-[Marco Tezzele](https://mtezzele.github.io/)
+* [Francesco Andreuzzi](https://github.com/fandreuz)
+* [Nicola Demo](https://nicolademo.xyz/)
+* [Sara Ichinaga](https://github.com/sichinaga)
+* [Marco Tezzele](https://mtezzele.github.io/)
 
 # Governing Rules and Duties
 ## Steering Council
