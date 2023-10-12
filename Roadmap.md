@@ -25,7 +25,7 @@ The PyDMD team continuously tracks the latest research contributions in the fiel
 
 ## Integration with Array API standard
 
-We are considering the integration of PyDMD with the ongoing effort to develop a standard Python Array API. This will make PyDMD compatible out-of-the-box with many linear algebra framework like CuPy, Dask and PyTorch. Previous efforts to develop an in-house generic interface have been abandoned due to the existence of better solutions, but we will keep the project as part of the organization for reference: [GLAPPO](https://github.com/PyDMD/glappo). At the moment we're waiting for the integration of advanced linear algebra operations in the Array API (e.g. SVD).
+We are considering the integration of PyDMD with the ongoing effort to develop a standard Python [Array API](https://github.com/data-apis/array-api). This will make PyDMD compatible out-of-the-box with many linear algebra framework like CuPy, Dask and PyTorch. Previous efforts to develop an in-house generic interface have been abandoned due to the existence of better solutions, but we will keep the project as part of the organization for reference: [GLAPPO](https://github.com/PyDMD/glappo). At the moment we're waiting for the integration of advanced linear algebra operations in the Array API (e.g. SVD).
 
 ## Changes in the PyDMD API
 
