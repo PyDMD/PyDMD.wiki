@@ -8,6 +8,7 @@ The PyDMD community strongly values inclusivity and diversity. We as members, co
 * [Francesco Andreuzzi](https://github.com/fandreuz)
 * [Nicola Demo](https://nicolademo.xyz/)
 * [Sara Ichinaga](https://github.com/sichinaga)
+* [Karl Lapo](https://github.com/klapo)
 * [Marco Tezzele](https://mtezzele.github.io/)
 
 # Governing Rules and Duties
